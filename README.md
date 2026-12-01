@@ -31,22 +31,6 @@ portfolio/
 
 JavaScript ditulis dengan **ES Modules** dan kelas (`class`). Setiap komponen punya tanggung jawab sendiri, dan data sertifikat dipisah dari tampilan, jadi menambah sertifikat cukup dengan mengedit `assets/js/data/certificates.js`.
 
-## Menjalankan secara lokal
-
-Karena memakai ES Modules, buka lewat server lokal (bukan klik dua kali `index.html`):
-
-```bash
-# pilih salah satu
-python -m http.server 8000
-npx serve .
-```
-
-Lalu buka `http://localhost:8000`. Di VS Code bisa juga memakai ekstensi **Live Server**.
-
-## Deploy
-
-Di-host dengan **GitHub Pages**: Settings → Pages → Deploy from a branch → `main` / `(root)`.
-
 ## Teknologi
 
 HTML, CSS, JavaScript (ES Modules), Google Fonts (Pixelify Sans, Plus Jakarta Sans).
