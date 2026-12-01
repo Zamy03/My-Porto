@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ukasyah – Portofolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/sections.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <b>Ukasyah</b>
+    <nav aria-label="Navigasi">
+      <a href="#proyek">Proyek</a><a href="#keahlian">Keahlian</a><a href="#sertifikat">Sertifikat</a><a href="#kontak">Kontak</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="cloud k1" aria-hidden="true"><svg viewBox="0 0 35 11" shape-rendering="crispEdges"><path fill="currentColor" d="M8 0h9v2h4v2h6v2h5v2h3v3H0V8h2V5h3V3h3z"/></svg></div>
+  <div class="cloud k2" aria-hidden="true"><svg viewBox="0 0 35 11" shape-rendering="crispEdges"><path fill="currentColor" d="M8 0h9v2h4v2h6v2h5v2h3v3H0V8h2V5h3V3h3z"/></svg></div>
+  <div class="wrap">
+    <div>
+      <div class="hello">Halo, saya</div>
+      <h1>Ukasyah Abdulloh Azzam</h1>
+      <p>Data analyst yang senang mencari tahu apa yang sebenarnya dikeluhkan pelanggan, dari ribuan ulasan dan komentar yang berantakan.</p>
+      <div class="row">
+        <a class="btn" href="#proyek">Lihat proyek</a>
+        <a class="btn ghost" href="#kontak">Hubungi saya</a>
+      </div>
+      <div class="facts">
+        <span><b>D4 Teknik Informatika</b>, ULBI</span>
+        <span>Lulus <b>Agustus 2026</b></span>
+        <span>IPK <b>3,64</b></span>
+        <span>Bandung</span>
+      </div>
+    </div>
+    <div class="shot">
+      <div class="frame pix"><img class="pix" src="assets/img/profile.jpg" alt="Ukasyah saat wisuda, mengenakan selempang Mahasiswa Berprestasi, di depan gedung ULBI"></div>
+      <div class="badge pix"><b>Mahasiswa Berprestasi</b>D4 Teknik Informatika 2026</div>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-label="Ringkasan angka">
+  <div class="wrap nums">
+    <div><b>40.575</b><span>ulasan aplikasi kurir saya kumpulkan dan olah</span></div>
+    <div><b>91,40%</b><span>akurasi model sentimen di Tugas Akhir</span></div>
+    <div><b>0,98</b><span>korelasi hasil analisis dengan data rating</span></div>
+    <div><b>95,90%</b><span>akurasi model saat magang di DAMRI</span></div>
+  </div>
+</section>
+
+<section class="band" id="proyek" style="padding-top:0">
+  <div class="wrap">
+    <h2>Proyek</h2>
+    <p class="lede">Empat proyek, diurutkan dari yang paling dekat dengan pekerjaan analisis data.</p>
+
+    <article class="proj">
+      <div class="txt">
+        <div class="when">Tugas Akhir · Apr – Agu 2026</div>
+        <h3>Apa yang sebenarnya dikeluhkan pengguna aplikasi kurir?</h3>
+        <p>Rating bintang cuma bilang pengguna kecewa, bukan kecewa soal apa. Saya memecah sentimen per aspek layanan untuk JNE, J&amp;T, SiCepat, Lion Parcel, dan POS Aja.</p>
+        <ul>
+          <li>40.575 ulasan Google Play, dibersihkan menjadi 32.537.</li>
+          <li>5 kategori aspek disusun dengan Hierarchical LDA.</li>
+          <li>Audit leksikon InSet: 21% label sentimen dikoreksi.</li>
+          <li>Model IndoBERTweet + LoRA + GCN + Knowledge Graph, diuji dengan studi ablasi dan uji McNemar.</li>
+        </ul>
+        <div class="res">
+          <div><b>91,40%</b><span>akurasi (baseline 87,90%)</span></div>
+          <div><b>90,72%</b><span>F1-Macro (baseline 86,88%)</span></div>
+        </div>
+        <div class="stack">Python, PyTorch, Hugging Face, Stanza, Google Colab</div>
+      </div>
+      <figure>
+        <div class="pic pix"><img src="assets/img/projects/tugas-akhir-chart.png" alt="Grafik batang rating 1 bintang dan sentimen negatif per aplikasi kurir"></div>
+        <figcaption>Rating 1 bintang dan sentimen negatif bergerak hampir sama (r = 0,98). Rata-rata rating JNE 1,15 dan J&amp;T 1,43, sementara POS Aja 3,39.</figcaption>
+      </figure>
+    </article>
+
+    <article class="proj flip">
+      <div class="txt">
+        <div class="when">Magang, Perum DAMRI · Sep – Des 2025</div>
+        <h3>Kenapa penumpang DAMRI mengeluh di media sosial?</h3>
+        <p>Program Magang Berdampak Kemendiktisaintek. Saya menganalisis 1.148 komentar publik dari X dan TikTok untuk melihat aspek layanan mana yang paling perlu dibenahi.</p>
+        <ul>
+          <li>Pembersihan teks: normalisasi slang, stopword removal, stemming.</li>
+          <li>Pemetaan ke 5 aspek layanan dengan FastText dan cosine similarity.</li>
+          <li>Klasifikasi sentimen dengan TF-IDF + SVM, akurasi 95,90%.</li>
+        </ul>
+        <p style="margin-top:18px">Ketepatan waktu paling sering dibahas sekaligus paling banyak dikeluhkan. Harga dan tiket justru dipuji. Rekomendasinya: prioritaskan jadwal, dan pantau keluhan lewat dashboard.</p>
+        <div class="stack">Python, FastText, scikit-learn</div>
+      </div>
+      <figure>
+        <div class="pic pix"><img src="assets/img/projects/damri-heatmap.png" alt="Heatmap sentimen negatif, netral, dan positif per aspek layanan DAMRI"></div>
+        <figcaption>Sebaran sentimen per aspek. Mayoritas komentar netral (73,3%) dan positif (24,5%).</figcaption>
+      </figure>
+    </article>
+
+    <article class="proj">
+      <div class="txt">
+        <div class="when">Proyek 3 (mata kuliah) · Okt 2024 – Jan 2025 · tim 2 orang</div>
+        <h3>Shoju, toko baju online</h3>
+        <p>Pembeli masuk dengan akun Google dan membayar lewat Midtrans (e-wallet, transfer bank, kartu kredit). Stok divalidasi sebelum pesanan dibuat, dan setiap transaksi tercatat.</p>
+        <div class="stack">Node.js, Express.js, Supabase, Tailwind CSS</div>
+      </div>
+      <figure>
+        <div class="pic pix"><img src="assets/img/projects/shoju-login.png" alt="Halaman masuk toko online Shoju dengan tombol login Google"></div>
+      </figure>
+    </article>
+
+    <article class="proj" style="grid-template-columns:minmax(0,1fr)">
+      <div class="txt" style="max-width:640px">
+        <div class="when">Freelance · Juli 2025</div>
+        <h3>Undangan pernikahan digital</h3>
+        <p>Undangan berbasis website untuk klien. Ucapan tamu langsung masuk ke Google Sheets lewat API sehingga mudah direkap, dan tanggal acara terhubung ke Google Calendar.</p>
+        <div class="stack">HTML, CSS, JavaScript, Google Sheets API, Google Calendar API</div>
+        <p style="margin-top:22px"><a class="btn ghost" href="https://zamy03.github.io/wedding-invitation/">Buka situsnya</a></p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="band" id="keahlian" style="background:var(--sky)">
+  <div class="wrap">
+    <h2>Keahlian</h2>
+    <div class="skills">
+      <div><h4>Analisis data</h4><p>Python, SQL, data cleaning, web scraping, uji statistik, visualisasi data</p></div>
+      <div><h4>Machine learning &amp; NLP</h4><p>TF-IDF, SVM, FastText, IndoBERTweet, topic modeling (LDA)</p></div>
+      <div><h4>Tools</h4><p>PyTorch, Hugging Face, Google Colab, Git</p></div>
+      <div><h4>Database &amp; web</h4><p>MySQL, PostgreSQL, Supabase, Node.js, PHP</p></div>
+    </div>
+    <div class="org">
+      <b>Bendahara Umum, HIMATIF ULBI</b>
+      <span>Mar 2024 – Apr 2025 · mengelola anggaran, pencatatan keuangan, dan laporan pertanggungjawaban acara</span>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="sertifikat">
+  <div class="wrap">
+    <h2>Sertifikat &amp; penghargaan</h2>
+    <p class="lede">Klik untuk melihat lebih besar.</p>
+    <div class="certs" id="certificate-list"></div>
+  </div>
+</section>
+
+<section class="band contact" id="kontak">
+  <div class="wrap">
+    <div>
+      <h2>Mari ngobrol</h2>
+      <p class="lede">Saya terbuka untuk kesempatan magang dan posisi data analyst. Paling cepat dihubungi lewat email atau WhatsApp.</p>
+    </div>
+    <div class="list">
+      <div><small>Email</small><a href="mailto:ukasyah.azzam03@gmail.com">ukasyah.azzam03@gmail.com</a></div>
+      <div><small>WhatsApp</small><span>+62 858-9438-3455</span></div>
+      <div><small>GitHub</small><a href="https://github.com/Zamy03">github.com/Zamy03</a></div>
+      <div><small>Lokasi</small><span>Bandung, Jawa Barat</span></div>
+      <button class="btn" id="copy-email" type="button">Salin email</button>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>© 2026 Ukasyah Abdulloh Azzam</span><span>Bandung, Indonesia</span></div></footer>
+
+<dialog id="certificate-dialog" aria-label="Pratinjau sertifikat">
+  <div class="bar"><b data-dialog-title></b><button class="btn ghost" type="button" data-dialog-close>Tutup</button></div>
+  <img data-dialog-image src="" alt="">
+</dialog>
+
+<script type="module" src="assets/js/main.js"></script>
+</body>
+</html>

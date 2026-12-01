@@ -1,0 +1,30 @@
+/* ==========================================================
+   base.css — design tokens, reset, typography, shared utilities
+   ========================================================== */
+/* Design notes
+   VOICE: calm, open, confident — a fresh graduate who reads data carefully
+   IDEA: a clean personal site with a light pixel touch, like a notebook with a few pixel stickers
+   PICTURE: the graduation photo in a stepped pixel frame, with small pixel clouds drifting on a sky field
+   COLOUR and TYPE: white and soft sky blue, one deep blue accent; Pixelify Sans for the name and titles, Plus Jakarta Sans for reading
+   LAYOUT: wide airy bands, projects as alternating text and picture rows, certificates as a light grid */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1420);--ink:light-dark(#151a26,#eef1f6);--soft:light-dark(#4b5466,#a9b3c4);
+--sky:light-dark(#eaf3ff,#152036);--line:light-dark(#e3e8ef,#263147);--blue:light-dark(#2f55d4,#7da2ff);--blue2:light-dark(#9cc3ff,#2f55d4)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 'Plus Jakarta Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Pixelify Sans','Plus Jakarta Sans',sans-serif;font-weight:600;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,44px)}
+h3{font-size:clamp(22px,2.4vw,28px)}
+p{margin:0}a{color:var(--blue)}
+img{display:block;max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(5vw,20px)}
+.band{padding:clamp(72px,10vw,128px) 0}
+.lede{color:var(--soft);font-size:18px;max-width:56ch;margin-top:14px}
+.pix{clip-path:polygon(0 12px,6px 12px,6px 6px,12px 6px,12px 0,calc(100% - 12px) 0,calc(100% - 12px) 6px,calc(100% - 6px) 6px,calc(100% - 6px) 12px,100% 12px,100% calc(100% - 12px),calc(100% - 6px) calc(100% - 12px),calc(100% - 6px) calc(100% - 6px),calc(100% - 12px) calc(100% - 6px),calc(100% - 12px) 100%,12px 100%,12px calc(100% - 6px),6px calc(100% - 6px),6px calc(100% - 12px),0 calc(100% - 12px))}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:12px 22px;font:600 16px 'Plus Jakarta Sans',sans-serif;text-decoration:none;background:var(--blue);color:#fff;border:0;cursor:pointer}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--line)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:4px}

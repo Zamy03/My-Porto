@@ -1,0 +1,20 @@
+/* ==========================================================
+   components.css — reusable UI: certificate gallery and dialog
+   ========================================================== */
+/* certificates */
+.certs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:44px}
+.cert{all:unset;cursor:pointer;display:flex;flex-direction:column;gap:12px}
+.cert .th{background:var(--sky);height:220px;display:flex;align-items:center;justify-content:center;padding:18px;transition:background .2s}
+.cert:hover .th{background:color-mix(in srgb,var(--sky) 80%,var(--blue2))}
+.cert .th img{max-height:100%;width:auto;box-shadow:0 6px 18px rgba(21,26,38,.12)}
+.cert b{font-weight:600;line-height:1.35}
+.cert span{font-size:14px;color:var(--soft)}
+.cert.wide{grid-column:span 3;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:36px;align-items:center}
+.cert.wide .th{height:auto;padding:26px}
+.cert.wide .th img{width:100%}
+.cert.wide b{font:600 clamp(22px,2.4vw,28px)/1.15 'Pixelify Sans',sans-serif}
+.cert.wide p{color:var(--soft);margin-top:12px}
+dialog{border:0;padding:18px;background:var(--bg);color:var(--ink);max-width:min(92vw,920px);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+dialog::backdrop{background:rgba(15,20,32,.7)}
+dialog img{max-height:76vh;width:auto;margin:0 auto}
+dialog .bar{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:14px}

@@ -1,0 +1,6 @@
+/* ==========================================================
+   responsive.css — breakpoints and reduced-motion preferences
+   ========================================================== */
+@media (prefers-reduced-motion:reduce){.k1,.k2{animation:none}html{scroll-behavior:auto}}
+@media(max-width:860px){.hero .wrap,.proj,.contact .wrap{grid-template-columns:1fr}.proj.flip .txt{order:0}.shot{max-width:380px}.nums{grid-template-columns:repeat(2,minmax(0,1fr))}.skills{grid-template-columns:repeat(2,minmax(0,1fr))}.certs{grid-template-columns:repeat(2,minmax(0,1fr))}.cert.wide{grid-column:span 2;grid-template-columns:1fr}}
+@media(max-width:600px){.top nav a{padding:10px 8px;font-size:14px}.certs,.skills{grid-template-columns:1fr}.cert.wide{grid-column:auto}.list div{grid-template-columns:1fr;gap:2px}.shot .badge{left:10px}}
